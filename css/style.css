@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+body{
+  background-color: #EBF1F4;
+  color:#98A6BD ;
+  min-height: 100vh;
+  font-family: "Karla", sans-serif;
+  font-size: 16px;
+  display: grid;
+  place-content: center;
+  align-items: center;
+}
+.pricing-grid{
+  max-width: 700px;
+  margin: 1rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: .5rem;
+  box-shadow: 0 0 24px #ababab;
+  overflow: hidden;
+}
+.block{
+  padding: 2rem;
+}
+.block-1{
+  grid-column: span 2;
+  background-color: #fff;
+}
+.block-1 .heading{
+  color:#32D3D0 ;
+  margin-bottom: 1.25rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.block-1 .subheading{
+  color:#C0DF34 ;
+  margin-bottom: .75rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.block-1 .block-text{
+  line-height: 1.4;
+}
+.block-2 .heading,
+.block-3 .heading{
+  margin-bottom: .5rem;
+  font-size: 1.15rem;
+}
+.block-2{
+  background-color:#2AB2AF ;
+  color: #fff;
+}
+.block-2 .heading{
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.block-2 .pricing{
+  color:#EBF1F4 ;
+  margin-bottom: .5rem;
+}
+.block-2 .pricing .price{
+  color: #fff;
+  margin-bottom: .5rem;
+  font-size: 2.5rem;
+}
+.block-2 button{
+  cursor: pointer;
+  background-color: #C0DF34;
+  color: #fff;
+  width: 100%;
+  padding: 1rem;
+  margin-top: 2rem;
+  border: 0;
+  border-radius: .25rem;
+  box-shadow: 0 0 8px 1px #4e4e4e45;
+  
+}
+.block-3 a{
+  color: #fff;
+  margin-bottom: .15rem;
+  display: block;
+}
+.block-3 a:hover{
+  text-decoration: underline;
+}
+@media (max-width:540px){
+  .pricing-grid{
+    grid-template-columns: 1fr;
+  }
+  .block-1{
+    grid-column: span 1;
+  }
+}
